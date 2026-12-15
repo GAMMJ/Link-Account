@@ -11,6 +11,8 @@ services:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+      # 아래 폴더의 .sql 은 "볼륨이 비어 있을 때" 자동으로 1회 실행된다
+      - ./db:/docker-entrypoint-initdb.d
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U linkaccount -d linkaccount"]
       interval: 5s
