@@ -1,11 +1,11 @@
 import Link from "next/link";
+import GoogleButton from "@/components/GoogleButton";
 
 export default function LoginPage() {
   return (
     <main>
       <h1>로그인</h1>
 
-      {/* 이메일 + 비밀번호 로그인 */}
       <form>
         <label>
           <span>이메일</span>
@@ -19,21 +19,22 @@ export default function LoginPage() {
             autoComplete="current-password"
           />
         </label>
-        {/* TODO: 비밀번호 검증 → 세션 발급 */}
-        <button type="button" className="primary">
+        {/* TODO: password_hash 비교 → 세션 발급 */}
+        <button type="button" className="btn btn-primary">
           로그인
         </button>
       </form>
 
+      <div className="divider">또는</div>
+
+      {/* 3-A 진입점: 소셜 → 기존 이메일 계정 연동 */}
+      <GoogleButton label="Google로 로그인" />
+
       <hr />
 
-      {/* 소셜 로그인 — 3-A 진입점 */}
-      {/* TODO: GET /api/auth/google/start 로 이동 */}
-      <button type="button">Google로 로그인</button>
-
-      <hr />
-
-      <Link href="/signup">계정이 없으신가요? 회원가입</Link>
+      <p className="center">
+        <Link href="/signup">계정이 없으신가요? 회원가입</Link>
+      </p>
     </main>
   );
 }

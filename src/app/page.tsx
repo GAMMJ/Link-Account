@@ -4,19 +4,18 @@ export default function Home() {
   return (
     <main>
       <h1>Link Account</h1>
-      <p className="muted">로그인 연동 연습 프로젝트</p>
+      <p className="muted">소셜 로그인 ↔ 이메일 계정 연동 연습</p>
       <hr />
-      <ul>
-        <li>
-          <Link href="/login">로그인</Link>
-        </li>
-        <li>
-          <Link href="/signup">회원가입</Link>
-        </li>
-        <li>
-          <Link href="/account">내 계정 (연결 관리)</Link>
-        </li>
-      </ul>
+
+      <Link href="/login" className="btn btn-primary">
+        로그인
+      </Link>
+      <Link href="/signup" className="btn">
+        회원가입
+      </Link>
+      <Link href="/account" className="btn">
+        내 계정
+      </Link>
     </main>
   );
 }
