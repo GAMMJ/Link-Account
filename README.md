@@ -20,12 +20,22 @@ docker compose ps         # STATUS 가 (healthy) 인지 확인
 
 최초 실행 시 `db/schema.sql` 이 자동으로 적용되어 테이블이 만들어진다.
 
-### 2. 앱 실행
+### 2. 환경변수
+
+`.env.local.example` 을 복사해 `.env.local` 을 만든다. 이 파일은 Git 에 올라가지 않는다.
+
+```bash
+cp .env.local.example .env.local
+```
+
+### 3. 앱 실행
 
 ```bash
 npm install
 npm run dev               # http://localhost:3000
 ```
+
+연결이 잘 됐는지는 <http://localhost:3000/health> 에서 확인한다.
 
 ---
 
@@ -83,7 +93,7 @@ users                                identities
 
 - [x] 화면 (로그인 / 회원가입 / 내 계정) — UI only
 - [x] **PR #1** DB 띄우기 + 스키마
-- [ ] PR #2 Next.js ↔ Postgres 연결
+- [x] **PR #2** Next.js ↔ Postgres 연결
 - [ ] PR #3 이메일 회원가입 (bcrypt)
 - [ ] PR #4 이메일 로그인 + 세션
 - [ ] PR #5 Google 연결 (로그인된 상태)
