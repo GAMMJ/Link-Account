@@ -42,3 +42,6 @@ next-env.d.ts
 
 # 예시 파일은 커밋한다 (실제 값 없음)
 !.env.local.example
+
+# 개발 서버 로그 (로컬 전용)
+dev.log
