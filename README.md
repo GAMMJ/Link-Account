@@ -94,7 +94,7 @@ users                                identities
 - [x] 화면 (로그인 / 회원가입 / 내 계정) — UI only
 - [x] **PR #1** DB 띄우기 + 스키마
 - [x] **PR #2** Next.js ↔ Postgres 연결
-- [ ] PR #3 이메일 회원가입 (bcrypt)
+- [x] **PR #3** 이메일 회원가입 (bcrypt)
 - [ ] PR #4 이메일 로그인 + 세션
 - [ ] PR #5 Google 연결 (로그인된 상태)
 - [ ] PR #6 Google 로 신규 로그인 / 가입
