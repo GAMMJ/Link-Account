@@ -177,3 +177,29 @@ a {
   color: #999;
   font-size: 13px;
 }
+
+/* ---------- 안내 메시지 ---------- */
+
+.notice {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.notice-error {
+  border: 1px solid #f3c2c2;
+  background: #fdf3f3;
+  color: #b23b3b;
+}
+
+.notice-ok {
+  border: 1px solid #c2e0c6;
+  background: #f3faf4;
+  color: #2d7a3e;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
